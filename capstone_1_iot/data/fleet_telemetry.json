@@ -1,0 +1,100 @@
+[
+  {
+    "node_id": "NODE-01",
+    "bus_v": 24.1,
+    "vds_peak_v": 48.0,
+    "temp_c": 46.2,
+    "status": "ok"
+  },
+  {
+    "node_id": "NODE-02",
+    "bus_v": 24.4,
+    "vds_peak_v": 108.5,
+    "temp_c": 94.8,
+    "status": "critical_overvoltage"
+  },
+  {
+    "node_id": "NODE-03",
+    "bus_v": 23.9,
+    "vds_peak_v": 52.3,
+    "temp_c": 49.0,
+    "status": "ok"
+  },
+  {
+    "node_id": "NODE-04",
+    "bus_v": 11.2,
+    "vds_peak_v": 31.0,
+    "temp_c": 79.5,
+    "status": "brownout_warning"
+  },
+  {
+    "node_id": "IOT-101",
+    "bus_v": 24.1,
+    "vds_peak_v": 61.5,
+    "temp_c": 46.2,
+    "note": "Normal pump drive"
+  },
+  {
+    "node_id": "IOT-102",
+    "bus_v": 23.8,
+    "vds_peak_v": 64.0,
+    "temp_c": 48.0,
+    "note": "Normal fan node"
+  },
+  {
+    "node_id": "IOT-103",
+    "bus_v": 16.4,
+    "vds_peak_v": 58.2,
+    "temp_c": 51.3,
+    "note": "Brownout rail sag"
+  },
+  {
+    "node_id": "IOT-104",
+    "bus_v": 24.0,
+    "vds_peak_v": 114.6,
+    "temp_c": 79.0,
+    "note": "Inductive Vds spike"
+  },
+  {
+    "node_id": "IOT-105",
+    "bus_v": 23.9,
+    "vds_peak_v": 62.1,
+    "temp_c": 94.8,
+    "note": "Heatsink clogged thermal fault"
+  },
+  {
+    "node_id": "IOT-106",
+    "bus_v": 24.2,
+    "vds_peak_v": 59.8,
+    "temp_c": 43.5,
+    "note": "Nominal baseline"
+  },
+  {
+    "node_id": "IOT-107",
+    "bus_v": "NaN",
+    "vds_peak_v": 63.0,
+    "temp_c": 49.0,
+    "note": "ADC dropout NaN bus_v"
+  },
+  {
+    "node_id": "IOT-108",
+    "bus_v": 23.7,
+    "vds_peak_v": 68.4,
+    "temp_c": 55.2,
+    "note": "Nominal compressor"
+  },
+  {
+    "node_id": "IOT-109",
+    "bus_v": 17.2,
+    "vds_peak_v": 108.9,
+    "temp_c": 91.5,
+    "note": "Compound rail + Vds + thermal fault"
+  },
+  {
+    "node_id": "IOT-110",
+    "bus_v": 24.0,
+    "vds_peak_v": 60.1,
+    "temp_c": 44.1,
+    "note": "Nominal telemetry"
+  }
+]
